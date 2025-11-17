@@ -1,0 +1,132 @@
+
+header h1{
+   border: 5px solid blue;
+   color: blue;
+   border-radius: 50%;
+   width: 90px;
+   font-size: 50px;
+   font-weight:bold;
+   margin: auto;
+   text-align: center;
+   justify-content: center;
+}
+header h1:hover{
+   border: 10px double greenyellow;
+      color: greenyellow;
+
+}
+.one h1{
+   text-align: center;
+}
+.one p{
+   margin: auto;  
+   width: 600px;
+   text-align: center;
+}
+.one .btns{
+   text-align: center;
+   margin-block: 50px;
+}
+.one .btns .btn{
+   border-radius: 20px;
+   padding:10px 20px;
+}
+.one h3{
+   text-align: center;
+   margin-top: 50px;
+}
+
+
+.two{
+   display: flex;
+   margin: auto;
+   margin-block: 80px;
+   width: 900px;
+   gap: 60px;
+}
+.two div{
+   width: 400px;
+   display: block;
+}
+.two div img{
+   width: 400px;
+   display: block;
+}
+
+
+
+.three{
+   text-align: center;  
+}
+#pc{
+   margin-top: 50px;   
+   width: 400px;
+}
+#tel{
+   margin-top: 55px;
+   width: 100px;
+   position: absolute;
+   left: 55%;
+}
+
+
+
+
+
+.four{
+   text-align: center;
+   margin-bottom: 100px;
+}
+.four p{
+   margin-bottom: 50px;
+}
+.flex{
+   display: flex;
+   justify-content: center;
+   gap: 30px;
+}
+.bi{
+   font-size:30px;
+}
+.four.imgs{
+   display: flex;
+}
+.four .imgs img{
+   width: 220px;
+   height: 70px;
+}
+
+.four .some h1{
+   align-content: center;   
+}
+.four .some p{
+   margin: auto;
+   width: 800px;
+}
+
+footer{
+   display: flex;
+}
+footer h1{
+   border: 5px solid blue;
+   color: blue;
+   border-radius: 50%;
+   width: 90px;
+   font-size: 50px;
+   font-weight:bold;
+   text-align: center;
+   margin-inline: 100px;
+}
+.aFooter{
+   display: flex;
+   flex-wrap: wrap;
+}
+.aFooter a{
+   justify-content: space-between;
+   margin-inline: 80px;
+}
+.iFooter{
+   display: flex;
+   margin-inline: 120px;
+   justify-content: end;
+}
